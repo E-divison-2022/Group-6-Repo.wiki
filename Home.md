@@ -2,3 +2,5 @@
 |Sr.No|Name|Branch|Hobbies|Photo|
 |-----|----|------|-------|-----|
 |1|Harsh Patil|E&C|Playing vedio games|![](https://github.com/E-divison-2022/Group-6-Repo/blob/main/harsh.jpg)|
+|2|Deepa hakare|CSE|singing,watching movies|![IMG_20220516_232350](https://user-images.githubusercontent.com/105476379/168653705-c94af7be-10ec-436e-b2ce-ae1013226b4f.jpg)|
+
