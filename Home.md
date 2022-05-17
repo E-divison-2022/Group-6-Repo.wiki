@@ -1,7 +1,7 @@
 # Introduction
-|Sr.No|Name|Branch|Hobbies|Photo|
-|-----|----|------|-------|-----|
+|Sr.No|Name|Address|ABranch|Hobbies|Photo|
+|-----|----|-------|------|-------|-----|
 |1|Harsh Patil|E&C|Playing vedio games|![](https://github.com/E-divison-2022/Group-6-Repo/blob/main/harsh.jpg)|
 |2|Deepa hakare|CSE|singing,watching movies|![IMG_20220516_232350](https://user-images.githubusercontent.com/105476379/168653705-c94af7be-10ec-436e-b2ce-ae1013226b4f.jpg)|
 |3|AMIT GOUDAR|EE|Playing cricket,video games,Foot Ball|![](https://github.com/E-divison-2022/Group-6-Repo/blob/main/WhatsApp%20Image%202022-05-17%20at%201.16.00%20PM.jpeg)|
-|4|PRAJWAL HOSAKOTI|EC|Playing cricket,video games,|![](https://github.com/E-divison-2022/Group-6-Repo/blob/main/resized-image-Promo.jpeg)|
+|4|PRAJWAL HOSAKOTI|EC|Masaguppi-591312,mudalagi,belgaum|laying cricket,video games,|![](https://github.com/E-divison-2022/Group-6-Repo/blob/main/resized-image-Promo.jpeg)|
