@@ -1,6 +1,7 @@
-# Introduction
-# MENTOR 
-## Prof.Uma Patil
+# INTRODUCTION
+### MENTOR 
+#### Prof.Uma Patil
+
 |Sr.No|Name|Branch|Hobbies|Photo|Address|
 |-----|----|------|-------|-----|-------|
 |1|Harsh Patil|E&C|Playing video games|![](https://github.com/E-divison-2022/Group-6-Repo/blob/main/harsh.jpg)|Plot No 9 OPP APMC Market Yard Belgaum|
