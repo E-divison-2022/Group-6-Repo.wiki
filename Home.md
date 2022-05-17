@@ -1,8 +1,8 @@
 # INTRODUCTION
-### MENTOR 
-#### Prof.Uma Patil
-![](https://github.com/E-divison-2022/Group-6-Repo/blob/main/168780984-ec369273-8a3a-45d8-9a30-d9de12b38184%20(1).jpeg?raw=true)
-##### NEED STATEMENT
+## MENTOR 
+### Prof.Uma Patil
+![](https://github.com/E-divison-2022/Group-6-Repo/blob/main/mentor.jpg)
+#### NEED STATEMENT
 A civil contractor wants a machine that seperates granules from fine particles (sand sieving for construction) 
 
 |Sr.No|Name|Branch|Hobbies|Photo|Address|
