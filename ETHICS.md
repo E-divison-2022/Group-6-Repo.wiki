@@ -13,7 +13,7 @@ How does Marcus determine how much of the user's information should be shared wi
 3.Mention which solution did you choose? Justify by relating it to NSPE cannons/code of ethics?
 
 ## Resolving the Case Study
-### 1.What is the ethical Dilemma in the case Study?\
+### 1.What is the ethical Dilemma in the case Study?
 Ans:-
 To leak the personal information of the patients to the benefit of their company.\
   Sharing of personal details medical details.
